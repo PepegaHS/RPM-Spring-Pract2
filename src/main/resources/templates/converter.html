@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Converter page</title>
+</head>
+<body>
+    <h1>Страница конвертера</h1>
+
+    <form method="get" action = "/">
+        <input type="submit" value = "Переход на главную">
+    </form>
+
+    <form method="post" action="/converter">
+
+        <select name = "currency1" id = "currency1">
+            <option value = "₽">из ₽</option>
+            <option value = "$">из $</option>
+            <option value = "€">из €</option>
+        </select>
+
+        <input type="text" name="amount">
+
+        <select name = "currency2" id = "currency2">
+            <option value = "₽">в ₽</option>
+            <option value = "$">в $</option>
+            <option value = "€">в €</option>
+        </select>
+
+        <input type="submit" value="Отправить">
+
+    </form>
+
+    <p th:text="${result}"></p>
+    <p th:text="${error}"></p>
+</body>
+</html>
